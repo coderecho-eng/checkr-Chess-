@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: checkr-server
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build --workspace server
+    startCommand: npm run start --workspace server
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+
+  - type: web
+    name: checkr
+    runtime: static
+    buildCommand: npm install && npm run build --workspace client
+    staticPublishPath: ./client/dist
+    envVars:
+      - key: VITE_SERVER_URL
+        value: https://checkr-server.onrender.com

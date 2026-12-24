@@ -1,0 +1,12 @@
+.cg-wrap piece.bishop.black, .promotion-piece.black.bishop { background-image: url('/pieces/bB.webp'); }
+.cg-wrap piece.king.black, .promotion-piece.black.king { background-image: url('/pieces/bK.webp'); }
+.cg-wrap piece.knight.black, .promotion-piece.black.knight { background-image: url('/pieces/bN.webp'); }
+.cg-wrap piece.pawn.black, .promotion-piece.black.pawn { background-image: url('/pieces/bP.webp'); }
+.cg-wrap piece.queen.black, .promotion-piece.black.queen { background-image: url('/pieces/bQ.webp'); }
+.cg-wrap piece.rook.black, .promotion-piece.black.rook { background-image: url('/pieces/bR.webp'); }
+.cg-wrap piece.bishop.white, .promotion-piece.white.bishop { background-image: url('/pieces/wB.webp'); }
+.cg-wrap piece.king.white, .promotion-piece.white.king { background-image: url('/pieces/wK.webp'); }
+.cg-wrap piece.knight.white, .promotion-piece.white.knight { background-image: url('/pieces/wN.webp'); }
+.cg-wrap piece.pawn.white, .promotion-piece.white.pawn { background-image: url('/pieces/wP.webp'); }
+.cg-wrap piece.queen.white, .promotion-piece.white.queen { background-image: url('/pieces/wQ.webp'); }
+.cg-wrap piece.rook.white, .promotion-piece.white.rook { background-image: url('/pieces/wR.webp'); }
